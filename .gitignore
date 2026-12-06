@@ -14,6 +14,9 @@ real_out/
 real_out_full/
 real_out_fa/
 
+# internal planning notes (experimental design; keep out of public repo)
+DESIGN_v0.2.md
+
 # sandbox diagnostic leftovers (safe to delete manually)
 mk_*/
 test_*/
