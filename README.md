@@ -125,3 +125,13 @@ analyses.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Citing MusaBiD
+
+MusaBiD v0.1.0 is archived on Zenodo:
+
+> MusaBiD v0.1.0 (2026). Zenodo. https://doi.org/10.5281/zenodo.24893868
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24893868.svg)](https://doi.org/10.5281/zenodo.24893868)
+
+A machine-readable citation is provided in [CITATION.cff](CITATION.cff).

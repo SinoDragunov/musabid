@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MusaBiD, please cite it as below."
+title: "MusaBiD: bidirectional-promoter gene pair discovery with multi-omics evidence integration"
+type: software
+version: 0.1.0
+doi: 10.5281/zenodo.24893868
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/SinoDragunov/musabid"
+keywords:
+  - bidirectional promoter
+  - head-to-head gene pairs
+  - banana
+  - Musa
+  - epigenomics
+  - chromatin accessibility
+  - co-expression
+abstract: >-
+  MusaBiD identifies head-to-head (divergent) gene pairs sharing a
+  bidirectional promoter in plant genomes and integrates epigenome
+  (DNase-seq, histone ChIP-seq), signal and RNA-seq co-expression
+  evidence with priority tiers for downstream functional validation.
