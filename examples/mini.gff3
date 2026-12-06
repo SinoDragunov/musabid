@@ -1,0 +1,11 @@
+##gff-version 3
+##sequence-region chr1 1 7000
+chr1	sim	gene	1000	2000	.	-	.	ID=gA;Name=GeneA;biotype=protein_coding
+chr1	sim	gene	2500	3500	.	+	.	ID=gB;Name=GeneB;biotype=protein_coding
+chr1	sim	gene	4000	4100	.	-	.	ID=gC;Name=GeneC;biotype=protein_coding
+chr1	sim	gene	4150	4200	.	+	.	ID=gD;Name=GeneD;biotype=protein_coding
+chr1	sim	ncRNA	4120	4130	.	-	.	ID=nc1;Name=NcRNA1
+chr1	sim	gene	5000	5100	.	+	.	ID=gE;Name=GeneE;biotype=protein_coding
+chr1	sim	gene	5200	5300	.	-	.	ID=gF;Name=GeneF;biotype=protein_coding
+chr1	sim	gene	6000	6300	.	-	.	ID=gG;Name=GeneG;biotype=protein_coding
+chr1	sim	gene	6350	6500	.	+	.	ID=gH;Name=GeneH;biotype=protein_coding

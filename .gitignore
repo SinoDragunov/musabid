@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest_tmp/
+.pytest_tmp_local/
+build/
+dist/
+biprom_out/
+musabid_out/
+demo_out/
+demo_out2/
+real_out/
+real_out_full/
+real_out_fa/
+
+# sandbox diagnostic leftovers (safe to delete manually)
+mk_*/
+test_*/
+tmp*/
+pytest-cache-files-*
+.venv/

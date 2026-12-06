@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musabid"
+version = "0.1.0"
+description = "MusaBiD: identify head-to-head (bidirectional-promoter) gene pairs in plant genomes, tuned for banana (Musa)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "MusaBiD developers" }]
+keywords = ["banana", "musa", "bidirectional promoter", "head-to-head", "divergent genes", "GFF3"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+musabid = "musabid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# No cache writes: the cache dir cannot be created in this sandbox.
+addopts = "-p no:cacheprovider"
