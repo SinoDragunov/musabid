@@ -31,17 +31,15 @@ intervening gene — of any biotype — breaks adjacency). Convergent
 Zero-dependency (Python >= 3.9), including FASTA extraction:
 
 ```bash
-pip install -e .              # console command: musabid
-# or run without installing:
-#   PYTHONPATH=src python -m musabid find ...
-```
-
-Run the tests:
-
-```bash
 pip install musabid                                              # ordinary users (PyPI)
 pip install "git+https://github.com/SinoDragunov/musabid.git"    # or install from GitHub
 pip install -e ".[dev]"                                          # developers: editable + test deps
+```
+
+Run the tests (after the developer install):
+
+```bash
+pytest -q
 ```
 
 ## Quick start
