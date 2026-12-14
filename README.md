@@ -39,8 +39,9 @@ pip install -e .              # console command: musabid
 Run the tests:
 
 ```bash
-pip install -e ".[dev]"
-pytest -q
+pip install musabid                                              # ordinary users (PyPI)
+pip install "git+https://github.com/SinoDragunov/musabid.git"    # or install from GitHub
+pip install -e ".[dev]"                                          # developers: editable + test deps
 ```
 
 ## Quick start
